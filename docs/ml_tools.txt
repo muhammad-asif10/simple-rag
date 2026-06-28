@@ -1,0 +1,10 @@
+Python is a popular programming language for AI and data science.
+PyTorch and TensorFlow are the two most popular deep learning frameworks.
+Hugging Face is a platform that hosts thousands of open-source AI models.
+BERT is a transformer model developed by Google for NLP tasks.
+GPT (Generative Pre-trained Transformer) is developed by OpenAI and powers ChatGPT.
+Gemini is Google's family of multimodal AI models, available via Google AI Studio.
+Llama is Meta's open-source large language model family, available on Hugging Face.
+Fine-tuning means training a pre-trained model further on your own specific dataset.
+Prompt engineering is the practice of crafting inputs to get better outputs from LLMs.
+Zero-shot learning means asking an LLM to do a task it wasn't explicitly trained on.

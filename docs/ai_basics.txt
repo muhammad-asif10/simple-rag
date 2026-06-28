@@ -1,0 +1,10 @@
+Artificial Intelligence (AI) is the simulation of human intelligence in machines.
+Machine Learning (ML) is a subset of AI that allows systems to learn from data automatically.
+Deep Learning is a subset of ML that uses neural networks with many layers.
+Natural Language Processing (NLP) allows computers to understand and generate human language.
+RAG stands for Retrieval-Augmented Generation. It combines a retrieval system with a language model.
+In RAG, relevant documents are first retrieved from a database, then passed to an LLM as context.
+Vector databases store embeddings — numerical representations of text used for similarity search.
+Embeddings are created by encoder models like sentence-transformers or OpenAI's text-embedding model.
+ChromaDB is a free, open-source vector database that runs locally on your machine.
+LangChain is a popular framework for building LLM-powered applications and AI agents.
